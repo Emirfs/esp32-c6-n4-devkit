@@ -2,9 +2,7 @@
 
 A small KiCad carrier / breakout board for a compact **ESP32-C6 N4** board whose pins sit on a **1.27 mm pitch**.
 It brings every pin out to breadboard-friendly **2.54 mm headers** (one 12-pin and one 16-pin row), so the
-module can be plugged into a breadboard or wired with standard jumpers. The
-[RFID lock sketch](https://github.com/Emirfs/arduino-sketches/tree/main/kilit_sistemi) in `arduino-sketches`
-runs on this ESP32-C6 N4 board.
+module can be plugged into a breadboard or wired with standard jumpers.
 
 ![PCB top view](docs/images/pcb_top.png)
 
